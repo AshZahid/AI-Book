@@ -1,0 +1,19 @@
+# Service to move manipulator to a specific pose
+# Request: Target pose and movement parameters
+# Response: Success status and execution information
+
+# Request
+geometry_msgs/PoseStamped target_pose
+float32 position_tolerance
+float32 orientation_tolerance
+float32 max_velocity
+bool avoid_collisions
+
+---
+# Response
+bool success
+string message
+builtin_interfaces/Time execution_time
+geometry_msgs/PoseStamped actual_final_pose
+bool collisions_detected
+float32 path_length

@@ -1,0 +1,16 @@
+# Service to initialize the VSLAM system
+# Request: Configuration parameters for initialization
+# Response: Success status and initialization details
+
+# Request
+string config_file_path
+bool reset_existing_map
+float32 initial_scale
+geometry_msgs/Pose initial_pose
+
+---
+# Response
+bool success
+string message
+string session_id
+builtin_interfaces/Time initialization_time

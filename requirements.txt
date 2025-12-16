@@ -1,0 +1,31 @@
+# Core dependencies for AI-Robot Brain Development
+numpy>=1.21.0
+opencv-python>=4.5.0
+matplotlib>=3.5.0
+psutil>=5.8.0
+gputil>=1.4.0
+pyyaml>=6.0
+dataclasses>=0.6
+asyncio>=3.4.3
+
+# ROS 2 related (these are typically installed separately with ROS)
+# rclpy
+# sensor_msgs
+# geometry_msgs
+# std_msgs
+
+# Testing and development
+pytest>=7.0.0
+pytest-cov>=4.0.0
+flake8>=5.0.0
+mypy>=0.991
+black>=23.0.0
+
+# Machine Learning
+torch>=1.12.0
+torchvision>=0.13.0
+torchaudio>=0.12.0
+
+# Additional utilities
+pandas>=1.4.0
+scipy>=1.8.0

@@ -1,0 +1,136 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* AI-Robot themed color scheme with requested styling */
+:root {
+  --ifm-color-primary: #1a73e8; /* Robot blue */
+  --ifm-color-primary-dark: #1866d1;
+  --ifm-color-primary-darker: #165bb8;
+  --ifm-color-primary-darkest: #124a99;
+  --ifm-color-primary-light: #3b8cff;
+  --ifm-color-primary-lighter: #63a5ff;
+  --ifm-color-primary-lightest: #8bbcff;
+  --ifm-color-secondary: #0f9d58; /* Sensor green */
+  --ifm-color-secondary-dark: #0d8a4a;
+  --ifm-color-secondary-darker: #0b763c;
+  --ifm-color-secondary-darkest: #095d2e;
+  --ifm-color-secondary-light: #11af65;
+  --ifm-color-secondary-lighter: #15c377;
+  --ifm-color-secondary-lightest: #19d789;
+  --ifm-color-accent: #ff6d01; /* Processing orange */
+  --ifm-color-accent-dark: #e66201;
+  --ifm-color-accent-darker: #cc5701;
+  --ifm-color-accent-darkest: #b34c01;
+  --ifm-color-accent-light: #ff7e21;
+  --ifm-color-accent-lighter: #ff9044;
+  --ifm-color-accent-lightest: #ffa267;
+  --ifm-color-button: #d32f2f; /* Red button color */
+  --ifm-color-button-hover: #b71c1c; /* Darker red for hover */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.1);
+  --ifm-navbar-background-color: #e0e0e0; /* Light grey header */
+  --ifm-navbar-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+  --ifm-footer-background-color: #e0e0e0; /* Light grey footer */
+  --ifm-footer-link-color: #212121; /* Dark text for footer links to match navbar style */
+  --ifm-hero-background-color: #000000; /* Black hero section */
+  --ifm-hero-text-color: #ffffff; /* White hero text */
+}
+
+/* Override hero section text color */
+.hero--primary {
+  background-color: var(--ifm-hero-background-color);
+  color: var(--ifm-hero-text-color);
+}
+
+.hero__title {
+  color: var(--ifm-hero-text-color);
+}
+
+.hero__subtitle {
+  color: var(--ifm-hero-text-color);
+}
+
+/* Red button styling */
+.button--secondary {
+  background-color: var(--ifm-color-button);
+  border-color: var(--ifm-color-button);
+  color: white;
+}
+
+.button--secondary:hover {
+  background-color: var(--ifm-color-button-hover);
+  border-color: var(--ifm-color-button-hover);
+  color: white;
+}
+
+/* Footer link styling to match navbar theme */
+.footer {
+  background-color: var(--ifm-footer-background-color);
+}
+
+.footer a {
+  color: var(--ifm-footer-link-color);
+}
+
+.footer a:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* Additional button styling for any other button classes */
+.button {
+  transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #4285f4;
+  --ifm-color-primary-dark: #2a75f3;
+  --ifm-color-primary-darker: #1a68f3;
+  --ifm-color-primary-darkest: #0d5ae6;
+  --ifm-color-primary-light: #5a96f5;
+  --ifm-color-primary-lighter: #73a7f7;
+  --ifm-color-primary-lightest: #8bb9f8;
+  --ifm-color-secondary: #34a853;
+  --ifm-color-secondary-dark: #2d9147;
+  --ifm-color-secondary-darker: #267a3c;
+  --ifm-color-secondary-darkest: #1f6331;
+  --ifm-color-secondary-light: #47b565;
+  --ifm-color-secondary-lighter: #5bc178;
+  --ifm-color-secondary-lightest: #6fcf8a;
+  --ifm-color-accent: #ff8a00;
+  --ifm-color-accent-dark: #e67c00;
+  --ifm-color-accent-darker: #cc6d00;
+  --ifm-color-accent-darkest: #b35f00;
+  --ifm-color-accent-light: #ff9924;
+  --ifm-color-accent-lighter: #ffa74d;
+  --ifm-color-accent-lightest: #ffb575;
+  --ifm-color-button: #e53935; /* Red button color for dark mode */
+  --ifm-color-button-hover: #c62828; /* Darker red for hover in dark mode */
+  --docusaurus-highlighted-code-line-bg: rgba(66, 133, 244, 0.2);
+  --ifm-navbar-background-color: #bdbdbd; /* Light grey header for dark mode */
+  --ifm-footer-background-color: #bdbdbd; /* Light grey footer for dark mode */
+  --ifm-footer-link-color: #212121; /* Dark text for footer links to match navbar style in dark mode */
+  --ifm-hero-background-color: #000000; /* Black hero section */
+  --ifm-hero-text-color: #ffffff; /* White hero text */
+}
+
+/* Footer link styling for dark mode */
+[data-theme='dark'] .footer {
+  background-color: var(--ifm-footer-background-color);
+}
+
+[data-theme='dark'] .footer a {
+  color: var(--ifm-footer-link-color);
+}
+
+[data-theme='dark'] .footer a:hover {
+  color: var(--ifm-color-primary);
+}

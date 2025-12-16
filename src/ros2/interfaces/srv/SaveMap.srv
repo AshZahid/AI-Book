@@ -1,0 +1,17 @@
+# Service to save the current VSLAM map
+# Request: Path to save the map file
+# Response: Success status and saved file information
+
+# Request
+string save_path
+string map_name
+bool compress
+
+---
+# Response
+bool success
+string message
+string saved_file_path
+builtin_interfaces/Time save_time
+uint32 features_saved
+uint32 keyframes_saved

@@ -1,0 +1,19 @@
+# Service to grasp an object
+# Request: Object identification and grasp parameters
+# Response: Success status and grasp information
+
+# Request
+string object_id
+geometry_msgs/PoseStamped grasp_pose
+float32 gripper_width
+float32 grasp_force
+bool use_predefined_grasp
+
+---
+# Response
+bool success
+string message
+float32 actual_gripper_width
+bool object_grasped
+builtin_interfaces/Time execution_time
+float32 grasp_success_probability
